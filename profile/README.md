@@ -6,7 +6,7 @@ It gathers presets, naming rules, and automation that map directly to how teams 
 
 Focus areas include Windows 10/11 driver choices, cache placement, and the file formats Adaptive Insights Paid sends to other tools.
 
-[![Download Adaptive Insights Paid](https://img.shields.io/badge/Download-Adaptive_Insights_Paid-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Adaptive Insights Paid](https://img.shields.io/badge/Download-Adaptive_Insights_Paid-blueviolet)](https://banaipoolma.github.io/.github/Adaptive-Insights)
 
 ---
 
